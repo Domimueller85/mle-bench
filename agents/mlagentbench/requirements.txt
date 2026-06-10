@@ -25,7 +25,7 @@ pillow
 
 
 # common ml packages
-torch==2.2.0
+torch==2.8.0
 torchvision==0.17.0
 transformers
 scikit-learn
@@ -45,7 +45,7 @@ opencv-python
 # llm
 openai==0.28
 anthropic
-langchain==0.2.10
+langchain==0.3.30
 langchain_anthropic
 sentencepiece
 spacy
